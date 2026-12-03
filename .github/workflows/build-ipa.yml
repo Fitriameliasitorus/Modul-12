@@ -20,7 +20,7 @@ jobs:
         run: flutter pub get
 
       - name: Build iOS (Tanpa Sertifikat)
-        run: flutter build ios --release --no-codesign
+        run: flutter build ios --release --no-codesign --dart-define-from-file=supabase.json
 
       - name: Package into IPA
         run: |
